@@ -1,7 +1,7 @@
 import os
 from flask import Flask
 app = Flask(__name__)
-
+# Sprawdzenie cache
 @app.route('/')
 def hello():
     return os.getenv("APP_MESSAGE", "Hello World!")
