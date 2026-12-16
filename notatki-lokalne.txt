@@ -1,0 +1,1 @@
+Lokalne notatki robocze - ten plik powinien zostac wykluczony przez .dockerignore.
